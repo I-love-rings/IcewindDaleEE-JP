@@ -1,0 +1,24 @@
+# 公開するものだけを下で指定する。ほかはゲームから作ったもの（英語の原文を含む）と作業中のもの
+/*
+!/.gitattributes
+!/.gitignore
+!/LICENSE
+!/README.md
+!/build.bat
+!/docs/
+/docs/*
+!/docs/README.txt
+!/src/
+!/text/
+/text/*
+!/text/dialog.tsv
+!/text/ui.tsv
+!/text/文体.md
+!/tools/
+/tools/*
+!/tools/M_JAJP.lua
+!/tools/dist.py
+!/tools/gen_proxy.py
+!/tools/ie.py
+!/tools/layout_test.py
+!/tools/pack.py
